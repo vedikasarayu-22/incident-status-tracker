@@ -66,10 +66,10 @@ incident-status-tracker/
 
 ## 7. Screenshots & Demonstration
 
-* **Dashboard Screenshot:** `![Incident Tracker Dashboard](./docs/dashboard.png)`
-* **Code0 Git Tree Audit:** `![Code0 Git Tree](./docs/code0-git-tree.png)`
-* **Code0 Flow Trace:** `![Code0 Trace](./docs/code0-trace.png)`
-* **Code0 Edge-Case Review:** `![Code0 Edge Cases](./docs/code0-edge-cases.png)`
+* **Dashboard Screenshot:** ![Incident Tracker Dashboard](./docs/dashboard.png)
+* **Code0 Git Tree Audit:** ![Code0 Git Tree](./docs/code0-git-tree.png)
+* **Code0 Flow Trace:** ![Code0 Trace](./docs/code0-trace.png)
+* **Code0 Edge-Case Review:** ![Code0 Edge Cases](./docs/code0-edge-cases.png)
 
 ## 8. AI Development Experience (`Code0`)
 
