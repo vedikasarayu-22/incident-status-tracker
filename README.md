@@ -1,4 +1,3 @@
-Got it — **no code boxes, no PowerShell script, no nested backticks** so you can just highlight from top to bottom, press **Ctrl + C**, and paste directly into `README.md` in VS Code!
 
 ---
 
