@@ -36,6 +36,7 @@ The application follows a layered client-server architecture with strict separat
 * **Centralized Error Middleware (`errorMiddleware.js`)** handles HTTP & Mongoose errors
 
 ### Project Structure
+```text
 incident-status-tracker/
 ├── backend/
 │   ├── config/db.js                  # MongoDB connection handler
@@ -51,7 +52,7 @@ incident-status-tracker/
 │   │   ├── App.jsx                   # Dashboard state, filters & UI components
 │   │   └── App.css                   # Responsive dark-theme styling
 └── docs/                             # Application screenshots
-
+```
 ## 5. Setup & Installation Instructions
 
 * **Prerequisites:** Node.js (v18+ recommended) and a MongoDB Atlas URI or local MongoDB instance.
