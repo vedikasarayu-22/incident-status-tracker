@@ -36,24 +36,21 @@ The application follows a layered client-server architecture with strict separat
 * **Centralized Error Middleware (`errorMiddleware.js`)** handles HTTP & Mongoose errors
 
 ### Project Structure
-
-* **backend/**
-* `config/db.js` — MongoDB connection handler
-* `controllers/incidentController.js` — CRUD, filtering & summary aggregation
-* `middleware/errorMiddleware.js` — Centralized HTTP & Mongoose error handler
-* `models/Incident.js` — Mongoose schema with enum & length rules
-* `routes/incidentRoutes.js` — REST endpoint definitions
-* `.env.example` — Environment variable template
-* `server.js` — Express app entry point
-
-
-* **frontend/src/**
-* `services/api.js` — Centralized Axios HTTP client
-* `App.jsx` — Dashboard state, filters & UI components
-* `App.css` — Responsive dark-theme styling
-
-
-* **docs/** — Application and Code0 screenshots
+incident-status-tracker/
+├── backend/
+│   ├── config/db.js                  # MongoDB connection handler
+│   ├── controllers/incidentController.js  # CRUD, filtering & summary aggregation
+│   ├── middleware/errorMiddleware.js # Centralized HTTP & Mongoose error handler
+│   ├── models/Incident.js            # Mongoose schema with enum & length rules
+│   ├── routes/incidentRoutes.js      # REST endpoint definitions
+│   ├── .env.example                  # Environment variable template
+│   └── server.js                     # Express app entry point
+├── frontend/
+│   ├── src/
+│   │   ├── services/api.js           # Centralized Axios HTTP client
+│   │   ├── App.jsx                   # Dashboard state, filters & UI components
+│   │   └── App.css                   # Responsive dark-theme styling
+└── docs/                             # Application screenshots
 
 ## 5. Setup & Installation Instructions
 
